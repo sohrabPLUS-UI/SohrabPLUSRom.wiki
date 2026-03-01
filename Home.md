@@ -1,0 +1,3 @@
+Welcome to the SohrabPLUSRom wiki!
+it is a custom rom created for a smooth experience with no bloatware or ads on your phone now the only phones that support this are redmi note 10 pro,poco x3 pro and oneplus 9 pro
+it has liquid glass, it can be used when the phone has android 10 to 14, no bloat or ads and it doesnt eat your ram and battery (which means yuou can use it very smoothly and lasts long) also if it overheats it is the phone's fault not the os 
